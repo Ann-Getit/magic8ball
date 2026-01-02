@@ -1,0 +1,86 @@
+<!doctype html>
+<html>
+ <head>
+    <title>Magic 8 Ball</title>
+
+
+
+    <style>
+
+
+    body {
+        background-color: rgba(0, 0, 0, 0.902);
+    }
+
+    .head {
+        background-color: aqua;
+        width: auto;
+        height: auto;
+        text-align: center;
+    }
+
+    .centre {
+       background-color: blueviolet;
+        width: auto;
+        height: auto;
+        text-align: center;
+         margin-top: 5rem;
+    }
+
+
+    button {
+        background-color: beige;
+        font-size: 15px;
+        font-weight: bold;
+    }
+
+    button:hover {
+        background-color: rgb(37, 37, 229);
+        color: yellow;
+    }
+
+    #question {
+        font-size: 25px;
+        font-weight: bold;
+    }
+
+    .suggestions {
+        margin-top: 50px;
+    }
+
+
+
+
+
+    </style>
+</head>
+<body>
+<div class="head">
+<h1>Magic 8 Ball Game!</h1>
+</div>
+<div class="centre">
+
+<p id="answer"></p>
+<input id="questionInput" type="text" placeholder="Ask a yes/no question..."/>
+<button onclick="askEightBall()">Ask the 8 Ball 🎱</button>
+
+<div class="suggestions">
+  <button onclick="setQuestion('Will I succeed?')">Will I succeed?</button>
+  <button onclick="setQuestion('Should I study today?')">Should I study?</button>
+  <button onclick="setQuestion('Is this a good idea?')">Is this a good idea?</button>
+</div>
+<p id="question"></p>
+
+<br>
+<canvas id="ball" width="300" height="300"></canvas>
+
+
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
