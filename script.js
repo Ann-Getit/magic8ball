@@ -8,6 +8,7 @@ let userQuestion = 'Am I going to school soon?';
   // starttekst
 drawBall('Ask me');
   
+
 function askEightBall() {
   const input = document.getElementById('questionInput');
   const questionEl = document.getElementById('question');
